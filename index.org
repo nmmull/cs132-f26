@@ -70,8 +70,8 @@ Crovella]].
 | [[*11-19 THU (Workshop)][11-19]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L21OrthogonalSets.html][Orthogonal Projection]] (Workshop)        | [[file:assignments/assign10.pdf][A10]] out, A9 due                          | ✓ |
 |-------+-----------------------------------------+------------------------------------------+---|
 | [[*11-23 MON (Lab 5)][11-23]] | Lab 5: [[file:labs/5/spec.pdf][PageRank]] ([[https://drive.google.com/file/d/1an81bdr86R209AdGyKLpyGS3htFpWas1/view?usp=share_link][lab5.zip]])              |                                          | ✓ |
-| [[*11-24 TUE (Lecture)][11-24]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L22LeastSquares.html][Least Squares]]                           |                                          |   |
-| 11-26 | *No Lecture*                            | Thanksgiving Recess                      |   |
+| [[*11-24 TUE (Lecture)][11-24]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L22LeastSquares.html][Least Squares]]                           |                                          | ✓ |
+| 11-26 | *No Lecture*                            | Thanksgiving Recess                      | ✓ |
 |-------+-----------------------------------------+------------------------------------------+---|
 | [[*11-30 MON (Quiz 4)][11-30]] | Quiz 4                                  |                                          |   |
 | [[*12-01 TUE (Lecture)][12-01]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L23LinearModels.html][Linear Models]]                           |                                          |   |
@@ -620,6 +620,9 @@ Piazza./
 ** 11-30 MON (Quiz 4)
 + Week: 14
 + Topics:
+  + Eigenvalues and eigenvectors
+  + The characteristic equation
+  + Diagonalization
 ** 12-01 TUE (Lecture)
 + Week: 14
 + Title: Linear Models
