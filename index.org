@@ -73,8 +73,8 @@ Crovella]].
 | [[*11-24 TUE (Lecture)][11-24]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L22LeastSquares.html][Least Squares]]                           |                                          | ✓ |
 | 11-26 | *No Lecture*                            | Thanksgiving Recess                      | ✓ |
 |-------+-----------------------------------------+------------------------------------------+---|
-| [[*11-30 MON (Quiz 4)][11-30]] | Quiz 4                                  |                                          |   |
-| [[*12-01 TUE (Lecture)][12-01]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L23LinearModels.html][Linear Models]]                           |                                          |   |
+| [[*11-30 MON (Quiz 4)][11-30]] | Quiz 4                                  |                                          | ✓ |
+| [[*12-01 TUE (Lecture)][12-01]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L23LinearModels.html][Linear Models]]                           |                                          | ✓ |
 | [[*12-03 THU (Workshop)][12-03]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L24SymmetricMatrices.html][Quadratic Forms]] (Workshop)              | A11 out, A10 due                         |   |
 |-------+-----------------------------------------+------------------------------------------+---|
 | [[*12-07 MON (Quiz 5)][12-07]] | Quiz 5                                  |                                          |   |
