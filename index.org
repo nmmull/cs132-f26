@@ -75,7 +75,7 @@ Crovella]].
 |-------+-----------------------------------------+------------------------------------------+---|
 | [[*11-30 MON (Quiz 4)][11-30]] | Quiz 4                                  |                                          | ✓ |
 | [[*12-01 TUE (Lecture)][12-01]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L23LinearModels.html][Linear Models]]                           |                                          | ✓ |
-| [[*12-03 THU (Workshop)][12-03]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L24SymmetricMatrices.html][Quadratic Forms]] (Workshop)              | A11 out, A10 due                         |   |
+| [[*12-03 THU (Workshop)][12-03]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L24SymmetricMatrices.html][Quadratic Forms]] (Workshop)              | [[file:assignments/assign11.pdf][A11]] out, A10 due                         | ✓ |
 |-------+-----------------------------------------+------------------------------------------+---|
 | [[*12-07 MON (Quiz 5)][12-07]] | Quiz 5                                  |                                          |   |
 | [[*12-08 TUE (Lecture)][12-08]] | [[http://mcrovella.github.io/CS132-Geometric-Algorithms/L25SVD.html][Singular Value Decomposition]]            |                                          |   |
@@ -664,7 +664,7 @@ Piazza./
   + Connect this to solving constrained optimization problems over
     quadratic forms
 + Notes:
-  + Assignment 11 released
+  + [[file:assignments/assign11.pdf][Assignment 11]] released
   + Assignment 10 due
 ** 12-07 MON (Quiz 5)
 + Week: 15
