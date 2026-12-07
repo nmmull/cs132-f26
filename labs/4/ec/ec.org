@@ -1,0 +1,34 @@
+#+title: Lab 4 Extra Credit Gallery
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="../../../style.css" />
+#+OPTIONS: html-style:nil H:2 toc:nil todo:nil author:nil date:nil
+#+HTML_LINK_HOME: ../../../index.html
+
+torus knot:
+
+#+ATTR_HTML: :width 250px
+[[file:torus-knot.png]]
+
+trefoil on a torus:
+
+#+ATTR_HTML: :width 250px
+[[file:trefoil-on-a-torus.png]]
+
+helix tower:
+
+#+ATTR_HTML: :width 250px
+[[file:helix-tower.png]]
+
+cat wearing sunglasses:
+
+#+ATTR_HTML: :width 250px
+[[file:cat-wearing-sunglasses.png]]
+
+bunny:
+
+#+ATTR_HTML: :width 250px
+[[file:bunny.png]]
+
+ethanol:
+
+#+ATTR_HTML: :width 250px
+[[file:ethanol.png]]
