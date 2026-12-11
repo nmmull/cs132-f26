@@ -10,11 +10,11 @@ done before. Additionally, check the [[https://nmmull.github.io/cs132-f26/workbo
 problems. Many of the problems that appear there are previous exam
 problems (you'll recognize some of them in the practice exams below).
 * Practice Exams
-+ [[file:practice-final-1.pdf][practice exam (1)]]
-+ [[file:practice-final-2.pdf][practice exam (2)]]
-+ [[file:practice-final-3.pdf][practice exam (3)]]
-+ [[file:practice-final-4.pdf][practice exam (4)]]
-+ [[file:practice-final-5.pdf][practice exam (5)]]
++ [[file:practice-final-1.pdf][practice exam (1)]] [[file:practice-final-1-sol.pdf][solutions]]
++ [[file:practice-final-2.pdf][practice exam (2)]] [[file:practice-final-2-sol.pdf][solutions]]
++ [[file:practice-final-3.pdf][practice exam (3)]] [[file:practice-final-3-sol.pdf][solutions]]
++ [[file:practice-final-4.pdf][practice exam (4)]] [[file:practice-final-4-sol.pdf][solutions]]
++ [[file:practice-final-5.pdf][practice exam (5)]] [[file:practice-final-5-sol.pdf][solutions]]
 * Topics
 ** Systems of linear equations
   - Counting solutions
